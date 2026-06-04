@@ -1,0 +1,19 @@
+
+repositories {
+    ///*
+    maven {
+        name "DDD repo"
+        url "http://doubledoordev.net/maven/"
+    }
+    //*/
+    /*
+    maven {
+    	name "Shadowcity repo"
+    	url "http://ci.builtbroken.com/maven/"
+    }
+    */
+}
+
+dependencies {
+	compile files("${project.projectDir}/libs/Origin-1.7.10-8.0.3.jar")
+}
